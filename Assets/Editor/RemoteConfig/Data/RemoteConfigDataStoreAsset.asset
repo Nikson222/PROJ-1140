@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 469c24fdb3bd6431b92cc1465bd9166b, type: 3}
+  m_Name: RemoteConfigDataStoreAsset
+  m_EditorClassIdentifier: 
+  _rsKeyList: "[\n  {\n    \"metadata\": {\n      \"entityId\": \"126a091c-3db8-423d-b822-fdee9702e867\"\n   
+    },\n    \"rs\": {\n      \"key\": \"checkLink\",\n      \"type\": \"string\",\n     
+    \"value\": \"https://normandcode.com/ZQ8CpvJ1\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"6bc8e0de-8450-46be-8082-e3e9f7e51891\"\n    },\n   
+    \"rs\": {\n      \"key\": \"blackLink\",\n      \"type\": \"string\",\n     
+    \"value\": \"https://normandcode.com/y9j4xLrz\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"6d7522c5-d944-4b86-a197-df326ca5e6e8\"\n    },\n   
+    \"rs\": {\n      \"key\": \"oneSignalKey\",\n      \"type\": \"string\",\n     
+    \"value\": \"9b1d4484-211f-4235-9807-c3251da3f34a\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"3caae723-18a0-4e79-a1d0-28ca794456ea\"\n    },\n   
+    \"rs\": {\n      \"key\": \"appsflyerDevKey\",\n      \"type\": \"string\",\n     
+    \"value\": \"eZFDgMxEkuueAbyzb2yWaA\"\n    }\n  },\n  {\n    \"metadata\": {\n     
+    \"entityId\": \"e1859437-9431-442f-b824-907d35749fcc\"\n    },\n    \"rs\": {\n     
+    \"key\": \"appID\",\n      \"type\": \"string\",\n      \"value\": \"6739883720\"\n   
+    }\n  },\n  {\n    \"metadata\": {\n      \"entityId\": \"bedab3f6-a48c-4e1d-9eeb-8635d65fdcac\"\n   
+    },\n    \"rs\": {\n      \"key\": \"canOpenBlack\",\n      \"type\": \"bool\",\n     
+    \"value\": true\n    }\n  }\n]"
+  _rsLastCachedKeyList: "[\n  {\n    \"metadata\": {\n      \"entityId\": \"126a091c-3db8-423d-b822-fdee9702e867\"\n   
+    },\n    \"rs\": {\n      \"key\": \"checkLink\",\n      \"type\": \"string\",\n     
+    \"value\": \"https://normandcode.com/ZQ8CpvJ1\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"6bc8e0de-8450-46be-8082-e3e9f7e51891\"\n    },\n   
+    \"rs\": {\n      \"key\": \"blackLink\",\n      \"type\": \"string\",\n     
+    \"value\": \"https://normandcode.com/y9j4xLrz\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"6d7522c5-d944-4b86-a197-df326ca5e6e8\"\n    },\n   
+    \"rs\": {\n      \"key\": \"oneSignalKey\",\n      \"type\": \"string\",\n     
+    \"value\": \"9b1d4484-211f-4235-9807-c3251da3f34a\"\n    }\n  },\n  {\n    \"metadata\":
+    {\n      \"entityId\": \"3caae723-18a0-4e79-a1d0-28ca794456ea\"\n    },\n   
+    \"rs\": {\n      \"key\": \"appsflyerDevKey\",\n      \"type\": \"string\",\n     
+    \"value\": \"eZFDgMxEkuueAbyzb2yWaA\"\n    }\n  },\n  {\n    \"metadata\": {\n     
+    \"entityId\": \"e1859437-9431-442f-b824-907d35749fcc\"\n    },\n    \"rs\": {\n     
+    \"key\": \"appID\",\n      \"type\": \"string\",\n      \"value\": \"6739883720\"\n   
+    }\n  },\n  {\n    \"metadata\": {\n      \"entityId\": \"bedab3f6-a48c-4e1d-9eeb-8635d65fdcac\"\n   
+    },\n    \"rs\": {\n      \"key\": \"canOpenBlack\",\n      \"type\": \"bool\",\n     
+    \"value\": true\n    }\n  }\n]"
+  _environments: "[\n  {\n    \"projectId\": \"e1fe4614-476e-4f6c-8098-b4dd99cf5074\",\n   
+    \"name\": \"production\",\n    \"id\": \"9ab67ac1-5ffa-4409-aa17-2b6a93ef7084\",\n   
+    \"isDefault\": true,\n    \"createdAt\": \"2025-03-06T10:57:28Z\",\n    \"updatedAt\":
+    \"2025-03-06T10:57:28Z\"\n  }\n]"
